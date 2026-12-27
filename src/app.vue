@@ -44,7 +44,7 @@ const options = ref({
 
 const onEdit = () => {
   const a = document.createElement('a')
-  a.href = 'https://www.umodoc.com/demo'
+  a.href = 'https://editor.umodoc.com/demo'
   a.target = '_blank'
   a.click()
   a.remove()

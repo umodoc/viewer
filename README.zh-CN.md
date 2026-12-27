@@ -1,5 +1,5 @@
 <p style="text-align: center; margin: 2rem 0;">
-<a href="https://www.umodoc.com" target="_blank"><img src="https://unpkg.com/@umoteam/editor-external@latest/static/logo.svg" alt="umodoc.com" width="280" /></a>
+<a href="https://umodoc.com" target="_blank"><img src="https://unpkg.com/@umoteam/editor-external@latest/static/logo.svg" alt="umodoc.com" width="280" /></a>
 </p>
 
 <p style="text-align: center;">
@@ -9,7 +9,7 @@
 <a href="https://www.npmjs.com/package/@umoteam/viewer" target="_blank"><img src="https://img.shields.io/npm/unpacked-size/%40umoteam%2Fviewer" /></a>
 <a href="https://github.com/umodoc/viewer/commits" target="_blank"><img src="https://img.shields.io/github/commit-activity/m/umodoc/viewer" /></a>
 </p>
-<p style="text-align: center;"><a href="https://dev.umodoc.com/en/docs/viewer">[English Documentation]</a> | 中文文档</p>
+<p style="text-align: center;"><a href="https://dev.umodoc.com/products/en/viewer">[English Documentation]</a> | 中文文档</p>
 
 # 基本介绍
 
@@ -21,13 +21,92 @@ Umo Viewer 是一款预览 Umo Editor 文档内容的文档查看器。Umo Viewe
 
 ![Umo Viewer](https://s2.umodoc.com/images/umo-viewer-cn@2x.png)
 
+## Umo Office 套件
+
+Umo Office 是面向企业业务系统的可嵌入办公组件套件，支持内网私有化部署。通过统一入口组件或按需引入独立应用包，即可在现有业务页面中嵌入 **Word、Excel、PPT、PDF、思维导图（Mind）、流程绘图（Draw）、自由白板（Canvas）、知识写作（Markdown）、图片处理（Pix）、问卷表单（Survey）** 等十款办公应用。组件在浏览器内直接按 DOCX、XLSX、PPTX、PDF 等原格式解析、编辑并写回业务系统，账号认证、权限控制与文件存储仍由您的业务后端管理；Vue 3 项目可直接以组件方式挂载，React、Angular 等其他前端框架可通过官方嵌入 SDK 集成。
+
+除核心办公应用外，Umo Office 还提供完整的配套扩展包，可按业务场景按需选用：
+
+- **文档预览器（[Viewer](https://umodoc.com/products/viewer)）**：独立轻量挂载，统一只读预览十余类办公文档与工程附件，支持目录导航、全文查找、密码解锁与打印。
+- **协作与文档服务端（[Server](https://umodoc.com/server)）**：支持私有部署的配套服务端，提供多人实时协同编辑、统一文档与模板服务、服务端变量批量生成及更多历史办公格式互转。
+- **AI 智能体（[AI](https://umodoc.com/ai)）**：内置与当前文档上下文联动的 AI 侧边栏与独立对话组件，支持文档创作、改写对比与工具调用，兼容主流大模型接口。
+- **命令行工具（[CLI](https://umodoc.com/cli)）**：面向本地终端与自动化流水线的文档命令行工具，支持在脚本中直接查询结构、读写内容、批量填充变量与转换格式。
+- **MCP 服务（[MCP](https://umodoc.com/mcp)）**：基于标准 Model Context Protocol，供各类 AI 客户端与编码智能体安全、结构化地读取、编辑和生成办公文档。
+
+相关链接：[官网](https://umodoc.com) | [在线体验](https://umodoc.com/apps) | [开发文档](https://dev.umodoc.com)
+
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/word@2x.png" alt="Umo Word" />
+        <br />
+        <strong>Umo Word · 文字文档</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/excel@2x.png" alt="Umo Excel" />
+        <br />
+        <strong>Umo Excel · 电子表格</strong>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/ppt@2x.png" alt="Umo PPT" />
+        <br />
+        <strong>Umo PPT · 演示文稿</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/pdf@2x.png" alt="Umo PDF" />
+        <br />
+        <strong>Umo PDF · PDF 文档</strong>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/mind@2x.png" alt="Umo Mind" />
+        <br />
+        <strong>Umo Mind · 思维导图</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/draw@2x.png" alt="Umo Draw" />
+        <br />
+        <strong>Umo Draw · 流程绘图</strong>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/canvas@2x.png" alt="Umo Canvas" />
+        <br />
+        <strong>Umo Canvas · 自由白板</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/md@2x.png" alt="Umo Markdown" />
+        <br />
+        <strong>Umo Markdown · 知识写作</strong>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/pix@2x.png" alt="Umo Pix" />
+        <br />
+        <strong>Umo Pix · 图片处理</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/survey@2x.png" alt="Umo Survey" />
+        <br />
+        <strong>Umo Survey · 问卷表单</strong>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 ## 在线体验
 
-访问[https://www.umodoc.com/demo?target=viewer](https://www.umodoc.com/demo?target=viewer)快速体验。
+访问[https://editor.umodoc.com/demo?target=viewer](https://editor.umodoc.com/demo?target=viewer)快速体验。
 
 ## 开发文档
 
-请访问[https://dev.umodoc.com/cn/docs/viewer](https://dev.umodoc.com/cn/docs/viewer)。
+请访问[https://dev.umodoc.com/products/cn/viewer](https://dev.umodoc.com/products/cn/viewer)。
 
 ## 核心特性
 
@@ -93,14 +172,13 @@ Umo Viewer 是一款预览 Umo Editor 文档内容的文档查看器。Umo Viewe
 - ⭐ 给[Umo Viewer 仓库](https://github.com/umodoc/viewer)点个 Star，表示对项目的支持。
 - 🔗 如果您在项目中使用了 Umo Viewer，请添加一个链接到 https://github.com/umodoc/viewer 。
 
-## Umo Team 出品
+## 其他产品
 
-- [Umo Editor](https://dev.umodoc.com/cn/docs/editor): 基于 Vue3 和 Tiptap 的本土化开源文档编辑器，专为国人用户设计。
-- [Umo Viewer](https://dev.umodoc.com/cn/docs/viewer): 开源轻量级的 Umo Editor 文档查看器。
-- [Umo Editor Next](https://dev.umodoc.com/cn/docs/next): Umo Editor 的增强版，在包含最新版本的 Umo Editor 所有功能的基础上，重点增加或者增强了对多用户在线协作编辑、文档批注(评论)、文档历史版本管理、AI 创作、文档导入导出、表格等功能的支持，同时增强了工具栏和页边栏等区域的自定义能力。
-- [Umo Editor Server](https://dev.umodoc.com/cn/docs/server): 为增强 Umo Editor 功能，如多用户在线协作编辑、文档批注(评论)、文档导入导出等功能而开发的配套服务器端软件。
-- [Umo Office Viewer](https://dev.umodoc.com/cn/docs/office-viewer): Umo Office Viewer 是一款 Office 文档查看器，支持在 Web 页面中查看包括 WPS 文档在内的 40 余种主流的办公文档。
-- [Umo Office Convert](https://dev.umodoc.com/cn/docs/office-convert): 将 Office、WPS 等 40 余种办公文档转换为可在线查看的文档格式，可与 Umo Office Viewer 结合使用实现办公文档的在线预览。
+- [Umo Office](https://umodoc.com): 面向业务系统的可嵌入办公套件，支持私有化部署，涵盖 Word、Excel、PPT、PDF、思维导图、流程图、白板、Markdown、图片、问卷十款办公应用与文档预览器，可按需接入多人协作、格式转换与 AI 能力。
+- [Umo Editor](https://dev.umodoc.com/products/cn/editor): 基于 Vue3 和 Tiptap 的本土化开源文档编辑器，专为国人用户设计。
+- [Umo Viewer](https://dev.umodoc.com/products/cn/viewer): 开源轻量级的 Umo Editor 文档查看器。
+- [Umo Editor Next](https://dev.umodoc.com/products/cn/next): Umo Editor 的增强版，在包含最新版本的 Umo Editor 所有功能的基础上，重点增加或者增强了对多用户在线协作编辑、文档批注(评论)、文档历史版本管理、AI 创作、文档导入导出、表格等功能的支持，同时增强了工具栏和页边栏等区域的自定义能力。
+- [Umo Editor Server](https://dev.umodoc.com/products/cn/server): 为增强 Umo Editor 功能，如多用户在线协作编辑、文档批注(评论)、文档导入导出等功能而开发的配套服务器端软件。
 
 ## 开源协议
 

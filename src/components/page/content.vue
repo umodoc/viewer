@@ -194,7 +194,7 @@ const checkPageContent = () => {
   const pageNode = pageRef.value.querySelector('.umo-page-content')
   if (!pageNode) {
     console.error(
-      'Please provide the document HTML content. See: https://dev.umodoc.com/en/docs/viewer/options#content',
+      'Please provide the document HTML content. See: https://dev.umodoc.com/products/en/viewer/options#content',
     )
     pageError.value = true
     return false

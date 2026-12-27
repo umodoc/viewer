@@ -1,5 +1,5 @@
 <p style="text-align: center; margin: 2rem 0;">
-<a href="https://www.umodoc.com" target="_blank"><img src="https://unpkg.com/@umoteam/editor-external@latest/static/logo.svg" alt="umodoc.com" width="280" /></a>
+<a href="https://umodoc.com" target="_blank"><img src="https://unpkg.com/@umoteam/editor-external@latest/static/logo.svg" alt="umodoc.com" width="280" /></a>
 </p>
 
 <p style="text-align: center;">
@@ -9,7 +9,7 @@
 <a href="https://www.npmjs.com/package/@umoteam/viewer" target="_blank"><img src="https://img.shields.io/npm/unpacked-size/%40umoteam%2Fviewer" /></a>
 <a href="https://github.com/umodoc/viewer/commits" target="_blank"><img src="https://img.shields.io/github/commit-activity/m/umodoc/viewer" /></a>
 </p>
-<p style="text-align: center;">English Documentation | <a href="https://dev.umodoc.com/cn/docs/viewer">[中文文档]</a></p>
+<p style="text-align: center;">English Documentation | <a href="https://dev.umodoc.com/products/cn/viewer">[中文文档]</a></p>
 
 # 中文介绍
 
@@ -29,13 +29,92 @@ Umo Viewer is a document viewer for previewing Umo Editor documents. It was crea
 
 ![Umo Viewer](https://s2.umodoc.com/images/umo-viewer-en@2x.png)
 
+## Umo Office
+
+Umo Office is an embeddable office component suite built for business applications, with full support for on-premises deployment. Mount the unified entry component or import individual packages on demand to bring ten office apps (**Word, Excel, PPT, PDF, Mind, Draw, Canvas, Markdown, Pix, and Survey**) directly into your existing web pages. Documents are parsed, edited, and saved back to your backend in their native formats (such as DOCX, XLSX, PPTX, and PDF) right in the browser, while authentication, permissions, and file storage remain under your system's control. Vue 3 apps can mount the components directly, and React, Angular, or vanilla JS projects can integrate via the official embed SDK.
+
+Beyond the ten core office apps, Umo Office provides modular extensions that you can adopt as needed:
+
+- **Document Viewer ([Viewer](https://umodoc.com/products/viewer))**: A standalone read-only viewer for previewing 10+ office and project file types with outline navigation, search, password unlock, and printing.
+- **Collaboration & Document Server ([Server](https://umodoc.com/server))**: An optional self-hosted companion server for real-time multi-user collaboration, unified document and template services, batch variable filling, and legacy office format conversion.
+- **AI Agents ([AI](https://umodoc.com/ai))**: Context-aware in-editor AI sidebar and standalone chat components for drafting, rewriting with diff review, and tool execution across mainstream LLM providers.
+- **Command-Line Tool ([CLI](https://umodoc.com/cli))**: A local CLI for inspecting, reading, editing, batch-populating template variables, and converting office documents in terminals and automation pipelines.
+- **MCP Server ([MCP](https://umodoc.com/mcp))**: A standard Model Context Protocol server enabling AI clients and coding agents to read, edit, and generate office documents with structured precision.
+
+Links: [Website](https://umodoc.com) | [Online Playground](https://umodoc.com/apps) | [Documentation](https://dev.umodoc.com)
+
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/word@2x.png" alt="Umo Word" />
+        <br />
+        <strong>Umo Word · Documents</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/excel@2x.png" alt="Umo Excel" />
+        <br />
+        <strong>Umo Excel · Spreadsheets</strong>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/ppt@2x.png" alt="Umo PPT" />
+        <br />
+        <strong>Umo PPT · Presentations</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/pdf@2x.png" alt="Umo PDF" />
+        <br />
+        <strong>Umo PDF · PDF Editor</strong>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/mind@2x.png" alt="Umo Mind" />
+        <br />
+        <strong>Umo Mind · Mind Maps</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/draw@2x.png" alt="Umo Draw" />
+        <br />
+        <strong>Umo Draw · Diagrams</strong>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/canvas@2x.png" alt="Umo Canvas" />
+        <br />
+        <strong>Umo Canvas · Whiteboard</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/md@2x.png" alt="Umo Markdown" />
+        <br />
+        <strong>Umo Markdown · Markdown</strong>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/pix@2x.png" alt="Umo Pix" />
+        <br />
+        <strong>Umo Pix · Image Editor</strong>
+      </td>
+      <td width="50%" align="center">
+        <img src="https://s3.umodoc.com/images/umo-office/survey@2x.png" alt="Umo Survey" />
+        <br />
+        <strong>Umo Survey · Forms &amp; Surveys</strong>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 ## Online Experience
 
-Visit [https://www.umodoc.com/demo?target=viewer](https://www.umodoc.com/demo?target=viewer) for a quick demo.
+Visit [https://editor.umodoc.com/demo?target=viewer](https://editor.umodoc.com/demo?target=viewer) for a quick demo.
 
 ## Documentation
 
-See [https://dev.umodoc.com/en/docs/viewer](https://dev.umodoc.com/en/docs/viewer).
+See [https://dev.umodoc.com/products/en/viewer](https://dev.umodoc.com/products/en/viewer).
 
 ## Key Features
 
@@ -97,14 +176,13 @@ If you find Umo Viewer useful, please consider supporting us in the following wa
 - ⭐ Star the [Umo Viewer repository](https://github.com/umodoc/viewer) to show your support.
 - 🔗 If you use Umo Viewer in your project, add a link to https://github.com/umodoc/viewer.
 
-## Products from Umo Team
+## Other Products
 
-- [Umo Editor](https://dev.umodoc.com/en/docs/editor): A localized open-source document editor based on Vue3 and Tiptap.
-- [Umo Viewer](https://dev.umodoc.com/en/docs/viewer): An open-source, lightweight document viewer for Umo Editor.
-- [Umo Editor Next](https://dev.umodoc.com/en/docs/next): An enhanced version of Umo Editor that includes all features of the latest Umo Editor while adding or improving support for multi-user real-time collaborative editing, document annotations (comments), document version history, AI-assisted creation, document import/export, tables, and more. It also enhances customization of toolbars and sidebars.
-- [Umo Editor Server](https://dev.umodoc.com/en/docs/server): A companion server-side software developed to extend Umo Editor capabilities such as multi-user collaborative editing, document annotations, and document import/export.
-- [Umo Office Viewer](https://dev.umodoc.com/en/docs/office-viewer): An Office document viewer that supports previewing over 40 mainstream office document in web pages.
-- [Umo Office Convert](https://dev.umodoc.com/en/docs/office-convert): Converts over 40 office formats into web-viewable formats, ready to pair with Umo Office Viewer for seamless online document preview.
+- [Umo Office](https://umodoc.com): An embeddable office suite for business systems with on-premises deployment support, covering ten office apps (Word, Excel, PPT, PDF, Mind, Draw, Canvas, Markdown, Pix, and Survey) and a multi-format document viewer, with optional real-time collaboration, format conversion, and AI capabilities.
+- [Umo Editor](https://dev.umodoc.com/products/en/editor): A localized open-source document editor based on Vue3 and Tiptap.
+- [Umo Viewer](https://dev.umodoc.com/products/en/viewer): An open-source, lightweight document viewer for Umo Editor.
+- [Umo Editor Next](https://dev.umodoc.com/products/en/next): An enhanced version of Umo Editor that includes all features of the latest Umo Editor while adding or improving support for multi-user real-time collaborative editing, document annotations (comments), document version history, AI-assisted creation, document import/export, tables, and more. It also enhances customization of toolbars and sidebars.
+- [Umo Editor Server](https://dev.umodoc.com/products/en/server): A companion server-side software developed to extend Umo Editor capabilities such as multi-user collaborative editing, document annotations, and document import/export.
 
 ## Open Source License
 

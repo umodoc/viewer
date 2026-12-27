@@ -6,7 +6,7 @@
     "umo editor",
     "vue viewer"
   ],
-  "homepage": "https://dev.umodoc.com/en/docs/viewer",
+  "homepage": "https://dev.umodoc.com/products/en/viewer",
   "bugs": {
     "url": "https://github.com/umodoc/viewer/issues",
     "email": "contact@umodoc.com"
@@ -15,7 +15,7 @@
   "author": {
     "name": "umodoc",
     "email": "contact@umodoc.com",
-    "url": "https://www.umodoc.com"
+    "url": "https://umodoc.com"
   },
   "repository": {
     "type": "git",

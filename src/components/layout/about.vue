@@ -19,19 +19,19 @@
         padding: 50px 0 40px;
       "
     >
-      <a href="https://www.umodoc.com" target="_blank">
+      <a href="https://umodoc.com" target="_blank">
         <img src="@/assets/images/logo.svg" width="160" style="display: flex" />
       </a>
       <p>
         Umo Viewer by
-        <a href="https://www.umodoc.com" target="_blank">Umodoc</a>
+        <a href="https://umodoc.com" target="_blank">Umodoc</a>
       </p>
       <p>{{ t('version') }}: Version {{ version }}</p>
       <p>
         <a href="https://github.com/umodoc" target="_blank"> Github </a>
         |
         <a
-          :href="`https://dev.umodoc.com/${locale === 'zh-CN' ? 'cn' : 'en'}/docs/viewer`"
+          :href="`https://dev.umodoc.com/products/${locale === 'zh-CN' ? 'cn' : 'en'}/viewer`"
           target="_blank"
         >
           {{ t('documentation') }}
